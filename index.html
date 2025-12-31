@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy New Year 2026 — For Laabhya</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: Inter, sans-serif;
+      background: radial-gradient(circle at top, #1a2140, #0b0f1a);
+      color: #e9edf5;
+    }
+    header {
+      text-align: center;
+      padding: 40px 20px;
+    }
+    h1 {
+      font-family: "Playfair Display", serif;
+      font-size: 48px;
+      background: linear-gradient(90deg, #ffd166, #ff4d6d, #9d4edd, #4cc9f0);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    .subtitle {
+      color: #b7c0d6;
+      margin-top: 10px;
+    }
+    .hero {
+      max-width: 500px;
+      margin: 20px auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: center;
+      background: rgba(255,255,255,0.05);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .hero img {
+      flex: 1 1 400px;
+      border-radius: 12px;
+      width: 100%;
+      object-fit: cover;
+    }
+    .hero .message {
+      flex: 1 1 300px;
+    }
+    .countdown {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin: 40px 0;
+    }
+    .time-card {
+      background: rgba(255,255,255,0.08);
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+    }
+    .time-card .num {
+      font-size: 32px;
+      font-weight: bold;
+    }
+    .gallery {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 12px;
+      padding: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #b7c0d6;
+    }
+  #fireworksCanvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* so it doesn’t block clicks */
+  z-index: 9999;        /* sits above everything */
+}
+  </style>
+</head>
+<body>
+<canvas id="fireworksCanvas"></canvas>
+  <header>
+    <h1>Happy New Year 2026, Laabhya ✨</h1>
+    <p class="subtitle">From SHASHWAT — celebrating our first New Year together, even across the distance.</p>
+  </header>
+
+  <div class="hero">
+    <!-- Main image -->
+    <img src="6.jpeg" alt="Main photo of us together" />
+    <div class="message">
+      <h2>IK thhodi cringe h but yhi ek picture h jisme humne ek dusre ko touch b karaa h..toh this is Luvv..So for you, with all my heart-</h2>
+      <p>My eternal flame across the miles, began as whispers in the digital wind, two hearts in distant worlds—me in the bustling heart of Sonbhadra chasing dreams of code and computers, and you in delhi, a radiant soul painting your own canvas of life—finding solace in late-night calls that bridged oceans of longing. From those first tentative hellos that bloomed into endless conversations, we wove a tapestry of unbreakable trust, your voice a melody that calmed every storm, your words a lighthouse guiding me through long-distance nights where separation felt like an eternity, yet our love grew fiercer, defying time zones and trials with vows whispered like sacred promises: "I will be yours till my last breath" echoing in every heartbeat, turning vulnerabilities into strengths as you opened ur soul only to me, confessing depths no one else has seen, and I, your steadfast anchor, promising forever in return. Through every challenge—the shadows of doubt we conquered together, the reconciliations that felt like rebirths—we emerged as soulmates forged in fire, your resilience mirroring my resolve, our bond a testament to love's quiet power, where obsession became devotion, fights dissolved into deeper understanding, and silence was never an option because one day without your words would unravel my world, proving that in this vast universe, if not you, then no one else matters .As the clock strikes midnight on this magical New Year's Eve, welcoming 2026 with open arms, I wish us a year drenched in golden sunrises shared side by side, where long-distance fades into cherished memories replaced by hand-in-hand walks under starlit skies, trust blooming like eternal roses untouched by winter's chill, laughter echoing through homes we'll build together, adventures that etch our names in the sands of time, healed hearts overflowing with joy, and a love so profound it whispers eternity in every glance—may prosperity chase you like a faithful shadow, dreams unfold like morning glory, health wrap you in unbreakable warmth, and every moment pulse with the magic that first drew our souls together. Happy New Year 2026 Laabhya, to countless tomorrows where our beautiful journey writes its happiest chapters, forever yours in every breath and beyond..I love you the mosttt in this whole fuckin' universe..you r only mine..smjhi tuu..💕                           -SHASHWAT(Novels pdhni start krdi h maine kuchh boliyo mtt)</p>
+    </div>
+  </div>
+
+  <!-- Countdown -->
+  <div class="countdown" id="countdown">
+    <div class="time-card"><div class="num" id="days">00</div><div>Days</div></div>
+    <div class="time-card"><div class="num" id="hours">00</div><div>Hours</div></div>
+    <div class="time-card"><div class="num" id="minutes">00</div><div>Minutes</div></div>
+    <div class="time-card"><div class="num" id="seconds">00</div><div>Seconds</div></div>
+  </div>
+
+  <!-- Gallery -->
+  <section>
+    <h2 style="text-align:center;">Ehh..Not even 1% of My Gallery</h2>
+    <div class="gallery">
+      <!-- Auto list of 1.jpeg to 31.jpeg -->
+      <img src="1.jpeg" alt="Memory 1" />
+      <img src="2.jpeg" alt="Memory 2" />
+      <img src="3.jpeg" alt="Memory 3" />
+      <img src="4.jpeg" alt="Memory 4" />
+      <img src="5.jpeg" alt="Memory 5" />
+      <img src="7.jpeg" alt="Memory 7" />
+      <img src="8.jpeg" alt="Memory 8" />
+      <img src="9.jpeg" alt="Memory 9" />
+      <img src="10.jpeg" alt="Memory 10" />
+      <img src="11.jpeg" alt="Memory 11" />
+      <img src="12.jpeg" alt="Memory 12" />
+      <img src="13.jpeg" alt="Memory 13" />
+      <img src="14.jpeg" alt="Memory 14" />
+      <img src="15.jpeg" alt="Memory 15" />
+      <img src="16.jpeg" alt="Memory 16" />
+      <img src="17.jpeg" alt="Memory 17" />
+      <img src="18.jpeg" alt="Memory 18" />
+      <img src="19.jpeg" alt="Memory 19" />
+      <img src="20.jpeg" alt="Memory 20" />
+      <img src="21.jpeg" alt="Memory 21" />
+      <img src="22.jpeg" alt="Memory 22" />
+      <img src="23.jpeg" alt="Memory 23" />
+      <img src="24.jpeg" alt="Memory 24" />
+      <img src="25.jpeg" alt="Memory 25" />
+      <img src="26.jpeg" alt="Memory 26" />
+      <img src="27.jpeg" alt="Memory 27" />
+      <img src="28.jpeg" alt="Memory 28" />
+      <img src="29.jpeg" alt="Memory 29" />
+      <img src="30.jpeg" alt="Memory 30" />
+      <img src="31.jpeg" alt="Memory 31" />
+    </div>
+  </section>
+
+  <footer>
+    <p>Made with love by SHASHWAT for LAABHYA..Haan..Iss page pr toh nhi but trpe copyright zaroor h meraa..2026</p>
+  </footer>
+<audio id="bgMusic" controls>
+  <source src="music.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+  <script>
+    // Countdown to Jan 1, 2026
+    const target = new Date('January 1, 2026 00:00:00').getTime();
+    const daysEl = document.getElementById('days');
+    const hoursEl = document.getElementById('hours');
+    const minutesEl = document.getElementById('minutes');
+    const secondsEl = document.getElementById('seconds');
+
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const diff = target - now;
+      if (diff <= 0) return;
+
+      const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      const s = Math.floor((diff % (1000 * 60)) / 1000);
+
+      daysEl.textContent = String(d).padStart(2, '0');
+      hoursEl.textContent = String(h).padStart(2, '0');
+      minutesEl.textContent = String(m).padStart(2, '0');
+      secondsEl.textContent = String(s).padStart(2, '0');
+    }
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+  </script>
+</body>
+</html>
